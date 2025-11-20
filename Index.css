@@ -1,0 +1,29 @@
+a{color:antiquewhite;
+text-decoration:none;}
+
+a:hover{ color: aqua;}
+a:visited{color: cadetblue;}
+ a:active{ color:azure}
+
+ 
+ button{
+    background-color: cyan; }
+
+button:hover{background-color:blue}
+
+
+input{border: 2px solid aquamarine;
+    background-color: chartreuse;}
+
+    input:focus{color: forestgreen;}
+
+
+   
+.card p{
+font-style:italic;
+text-decoration:none;color: #de8c8c;}
+
+.card h3{background-color: blue;
+padding: 30px; }
+
+.card p:hover{color: green;} 
